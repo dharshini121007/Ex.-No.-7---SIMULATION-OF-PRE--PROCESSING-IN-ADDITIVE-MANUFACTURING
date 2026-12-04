@@ -44,6 +44,18 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8b4c4b73-9f78-4688-83f2-d6a7dd771d61" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e59e843e-bf33-4739-9b7b-b185d28e9dc8" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c225d72b-f07b-47cd-a63f-b25f2db1f1d7" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/12871278-f86a-4a8c-a77e-f90a15b41757" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fda12c9a-b22e-4b45-ab27-603a537e5c11" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7f97b402-7f16-426b-b46b-83b9bb264ef2" />
+
 
 
 ### Name:Dharshini.M
