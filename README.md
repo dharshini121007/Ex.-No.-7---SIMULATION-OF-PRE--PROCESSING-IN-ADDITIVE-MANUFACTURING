@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 04/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -45,8 +45,9 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+
+### Name:Dharshini.M
+### Register Number:212225220025
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
